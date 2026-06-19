@@ -1,0 +1,6 @@
+{
+  "name": "AdAgent v1",
+  "description": "Der weltweit erste rein werbefinanzierte KI-Assistent. Überbrückt Rechenpausen mit kontextbezogener Werbung, um maximalen Nutzen kostenlos bereitzustellen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
